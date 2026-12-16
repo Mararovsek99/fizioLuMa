@@ -135,7 +135,7 @@ const priceList = [
         price: "30 €",
       },
       {
-        service: "Skupinjska vadba",
+        service: "Skupinska vadba",
         duration: "mesecni paket",
         price: "35 €",
       },

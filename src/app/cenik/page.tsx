@@ -61,7 +61,7 @@ const priceList = [
       },
       {
         service: "Normatec",
-        duration: "30 min",
+        duration: "60 min",
         price: "30 €",
       },
       {

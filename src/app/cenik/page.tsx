@@ -45,6 +45,11 @@ const priceList = [
         price: "50 €",
       },
       {
+        service: "Fizioterapija na domu",
+        duration: "60/45/30 min",
+        price: "50/45/30 €",
+      },
+      {
         service: "Tecar terapija",
         duration: "15-20 min",
         price: "20 €",
@@ -57,7 +62,7 @@ const priceList = [
       {
         service: "Normatec",
         duration: "30 min",
-        price: "15 €",
+        price: "30 €",
       },
       {
         service: "Elektroterapija",
@@ -117,7 +122,7 @@ const priceList = [
       {
         service: "Terapevtska masaža",
         duration: "90 min",
-        price: "60 €",
+        price: "75 €",
       },
     ],
   },
@@ -128,6 +133,11 @@ const priceList = [
         service: "Individualna funkcijska vadba",
         duration: "45-60 min",
         price: "30 €",
+      },
+      {
+        service: "Skupinjska vadba",
+        duration: "mesecni paket",
+        price: "35 €",
       },
     ],
   },
@@ -141,38 +151,14 @@ const priceList = [
       },
       {
         service: "Normatec",
-        duration: "1-10 dni",
-        price: "7 €/dan",
+        duration: "",
+        price: "5-7 €/dan",
       },
-      {
-        service: "Normatec",
-        duration: "11-20 dni",
-        price: "6 €/dan",
-      },
-      {
-        service: "Normatec",
-        duration: "21+ dni",
-        price: "5 €/dan",
-      },
+
       {
         service: "Elektrostimulator Globus",
         duration: "1 dan",
         price: "3 €",
-      },
-    ],
-  },
-  {
-    category: "Akcijski paketi",
-    items: [
-      {
-        service: "5× fizioterapija / limfna drenaža",
-        duration: "60 min",
-        price: "230 €",
-      },
-      {
-        service: "10× fizioterapija / limfna drenaža",
-        duration: "60 min",
-        price: "450 €",
       },
     ],
   },
